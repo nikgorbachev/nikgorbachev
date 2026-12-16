@@ -7,10 +7,11 @@ Applied AI & backend engineer in Bologna. I ship NLP and speech pipelines into p
 - **University of Helsinki:** research collaborator on [GAIK](https://github.com/GAIK-project/gaik-toolkit), a toolkit for keeping LLM extraction, transcription and translation inside strict schemas, plus evaluation pipelines for IE, ASR and MT.
 
 **Projects**
-- [vez-ai](https://github.com/nikgorbachev/vez-ai): a Bolognese dialect chatbot, Ministral-3B fine-tuned with QLoRA.
+- [automated-essay-scoring-russian-l2](https://github.com/nikgorbachev/automated-essay-scoring-russian-l2): ordinal deep learning for essay scoring in Russian as a second language (my MSc thesis).
 - [vits-finetuning-news-it](https://github.com/nikgorbachev/vits-finetuning-news-it): fine-tuning VITS for expressive Italian news TTS, from data collection to evaluation.
+- [vez-ai](https://github.com/nikgorbachev/vez-ai): a Bolognese dialect chatbot, Ministral-3B fine-tuned with QLoRA.
 - [musicoteca](https://github.com/nikgorbachev/musicoteca): a digital pinacoteca for songs. Takes Musixmatch lyrics and uses retrieval plus Mistral to write the context around them: the author, the era, the culture (Musicathon 2026).
-- [russian-l2-proficiency-scoring](https://github.com/nikgorbachev/russian-l2-proficiency-scoring): ordinal deep learning for essay scoring in Russian as a second language (my MSc thesis).
+
 
 Before: RAG helpdesk and hybrid search at Gramota.ru, dashboards and data-quality pipelines at OZON.
 
