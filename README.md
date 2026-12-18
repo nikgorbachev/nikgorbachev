@@ -1,6 +1,6 @@
 ### Hi, I'm Nik
 
-Applied AI & backend engineer in Bologna. I ship NLP and speech pipelines into production, and build the checks that tell me if they actually work.
+Applied AI & backend engineer in Bologna. I ship NLP and speech pipelines into production, and build the checks that tell me if these pipelines work.
 
 **Now**
 - **QN Media:** I built and run the article-narration service behind "Ascolta l'articolo" on [quotidiano.net](https://www.quotidiano.net/): FastAPI + Mistral Voxtral, with automated quality checks (WER/CER, pitch-contour analysis) that catch bad phrases for re-synthesis.
